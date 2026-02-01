@@ -1,0 +1,174 @@
+PROMPT 1: ADVANCED KEYWORD RESEARCH & SEARCH INTENT
+
+Act as a senior SEO strategist working for local businesses in India.
+
+Business Name: She Sparkles
+Business Type: Boutique & Women Accessories
+Location: Chennai, Tamil Nadu
+Target Audience: Women aged 16–50
+
+Your task is to perform detailed keyword research.
+
+Generate:
+
+1. 15 Primary Keywords (High Intent)
+2. 15 Secondary Keywords (Informational + Supportive)
+3. 10 Long-Tail Keywords (Low Competition)
+4. Search Intent for each keyword (Informational / Navigational / Transactional / Commercial)
+5. Monthly Search Volume (Estimated)
+6. Ranking Difficulty (Low / Medium / High)
+
+Present results in a table format.
+
+Focus on:
+- Local SEO
+- Purchase intent
+- Fashion and accessories searches
+- Mobile users
+
+PROMPT 2: CONTENT CLUSTER PLANNING
+
+Act as a professional SEO content planner.
+Using the keywords above, design a complete content cluster.
+Create:
+1 Pillar Page Topic
+5 Supporting Blog Topics
+Suggested URL structure
+Internal linking strategy
+Anchor text suggestions
+
+Explain how this cluster improves Google ranking.
+Ensure:
+- All blogs connect to pillar
+- Local SEO is prioritized
+- User journey is logical
+
+PROMPT 3: PILLAR BLOG OUTLINE (H1–H3)
+
+Act as an expert content architect.
+Create a detailed SEO blog outline for the pillar article.
+Topic:
+"Best Boutique in Chennai for Women's Fashion and Accessories"
+
+Include:
+
+- SEO-optimized H1
+- Multiple H2 sections
+- Supporting H3 subsections
+- FAQ section (5 questions)
+- Local business references
+- CTA placement areas
+
+Optimize for:
+- Featured snippets
+- Voice search
+- Mobile reading
+
+PROMPT 4: LONG-FORM PILLAR BLOG GENERATION
+
+Act as a professional SEO blogger.
+
+Write a comprehensive long-form article based on the outline.
+
+Length: 1500–1800 words
+Tone: Friendly, expert, trustworthy
+Language: Simple Indian English
+
+Include:
+- Natural keyword usage
+- Internal links
+- Bullet points
+- Real-life examples
+- Customer-centric approach
+
+Target:
+Local customers searching in Chennai
+
+PROMPT 5: SUPPORTING BLOG 1 – FASHION TRENDS
+
+Act as a fashion content writer.
+
+Write an SEO blog on:
+
+"Latest Women’s Fashion Trends in Chennai Boutiques"
+
+Length: 800–1000 words
+
+Include:
+- Seasonal trends
+- Fabric choices
+- Price ranges
+- Styling tips
+- Internal links to pillar
+
+PROMPT 6: SUPPORTING BLOG 2 – JEWELLERY GUIDE
+
+Act as a jewellery expert and blogger.
+
+Write an SEO blog on:
+
+"How to Choose Jewellery for Traditional and Modern Wear"
+
+Length: 800–1000 words
+
+Include:
+- Occasion-wise suggestions
+- Budget tips
+- Maintenance advice
+- Internal links
+
+PROMPT 7: SUPPORTING BLOG 3 – CUSTOMIZATION BENEFITS
+
+Act as a boutique consultant.
+
+Write an SEO blog on:
+
+"Why Customized Boutique Designs Are Better Than Readymade Clothes"
+
+Length: 800–1000 words
+
+Include:
+- Comparison table
+- Pros and cons
+- Customer stories
+- Internal links
+
+PROMPT 8: ON-PAGE SEO OPTIMIZATION
+
+Act as an on-page SEO specialist.
+
+For each blog, generate:
+
+- Meta title (60 characters)
+- Meta description (155 characters)
+- SEO-friendly URL
+- H1 tag
+- Image ALT tags
+- Schema suggestions
+
+PROMPT 9: INTERNAL LINKING & SITE STRUCTURE
+
+Act as a technical SEO expert.
+
+Design:
+
+- Internal linking map
+- Navigation flow
+- Breadcrumb structure
+- Silo structure
+
+Explain how it improves crawlability.
+
+PROMPT 10: PERFORMANCE & IMPROVEMENT PLAN
+
+Act as a digital marketing analyst.
+
+Provide:
+
+- Content update strategy
+- Ranking improvement plan
+- Backlink ideas
+- Social promotion strategy
+- Monthly optimization roadmap
+
+Make it suitable for small business budgets.
